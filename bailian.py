@@ -694,6 +694,8 @@ class BaiLian(WindowController):
         self.hwnd = self.get_hwnd(self.window_name)
 
     def do_task(self, task: str):
+        if not self.window_exists():
+            self.set_window()
         if self.get_window_size() != (567, 1064):
             self.set_window_size(567, 1064)
         if not self.window_exists():

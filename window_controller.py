@@ -3,7 +3,6 @@ import win32api
 import win32con
 import win32ui
 from PIL import Image, ImageGrab
-import pyautogui
 import random
 import time
 import numpy as np

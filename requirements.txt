@@ -1,6 +1,5 @@
 pywin32
 Pillow
-pyautogui
 numpy
 opencv-python
 scikit-image
